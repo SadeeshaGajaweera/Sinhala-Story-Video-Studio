@@ -1,0 +1,19 @@
+[
+  {
+    "id": "story_1795758357844",
+    "title": "සඳ එළිය යට හමුවීම (Romantic / ආදර කතාව)",
+    "audioUrl": "/output/sinhala_story_1795758354038.mp3",
+    "fileName": "sinhala_story_1795758354038.mp3",
+    "sizeBytes": 1166979,
+    "segmentCount": 14,
+    "createdAt": "2026-11-27T05:45:57.844Z",
+    "options": {
+      "narratorGender": "female",
+      "singleVoice": false,
+      "provider": "elevenlabs",
+      "femaleVoiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "maleVoiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "speed": 1
+    }
+  }
+]

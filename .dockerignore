@@ -1,0 +1,7 @@
+node_modules
+client/node_modules
+.git
+server/output/*.mp3
+server/cache/*.mp3
+server/cache/*.txt
+.env

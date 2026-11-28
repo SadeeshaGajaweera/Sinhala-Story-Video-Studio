@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+client/node_modules/
+
+# Environment Variables & Secrets (CRITICAL: Do NOT commit API keys)
+.env
+.env.local
+.env.*.local
+
+# Output files & caches (large generated audio/video)
+server/output/*.wav
+server/output/*.mp3
+server/output/*.mp4
+server/output/*.webm
+server/cache/*
+
+# Keep sample audio & history placeholder
+!server/output/test_sinhala_eleven.mp3
+!server/output/.gitkeep
+!server/cache/.gitkeep
+
+# System & Editor files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/
+.idea/

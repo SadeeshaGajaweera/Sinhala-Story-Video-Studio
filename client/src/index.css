@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Local & Google Fonts for Authentic Sinhala Typography */
+@font-face {
+  font-family: 'Noto Sans Sinhala';
+  src: url('/fonts/NotoSansSinhala-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Serif Sinhala';
+  src: url('/fonts/NotoSerifSinhala-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Abhaya Libre';
+  src: url('/fonts/AbhayaLibre-Regular.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100;
+    font-family: 'Inter', 'Noto Sans Sinhala', 'Nirmala UI', sans-serif;
+  }
+}
+
+.font-sinhala {
+  font-family: 'Noto Sans Sinhala', 'Nirmala UI', sans-serif;
+  line-height: 1.85;
+}
+
+.font-sinhala-serif {
+  font-family: 'Noto Serif Sinhala', 'Abhaya Libre', 'Iskoola Pota', serif;
+  line-height: 1.85;
+}
+
+.font-abhaya {
+  font-family: 'Abhaya Libre', 'Noto Serif Sinhala', serif;
+  line-height: 1.85;
+}
+
+/* Custom scrollbars for dark UI */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
